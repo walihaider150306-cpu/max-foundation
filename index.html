@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Max Foundation | Elite JEE, NEET & Foundation Coaching</title>
+  <meta name="description" content="Max Foundation is a premier coaching institute for IIT-JEE, NEET, and Foundation courses. Shape your future with our expert faculty and smart learning environment.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="glass-header" id="main-navigation-bar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo" onclick="app.showView('landing'); return false;">
+        <div class="brand-logo-icon">M</div>
+        <div class="brand-name">Max Foundation</div>
+      </a>
+      <nav class="nav-links">
+        <a href="#about-director" class="nav-link">From Director</a>
+        <a href="#team" class="nav-link">Our Team</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#facilities" class="nav-link">Facilities</a>
+        <a href="#fees" class="nav-link">Fee Structure</a>
+        <a href="#events" class="nav-link">Events</a>
+        <a href="#feedback" class="nav-link">Feedback</a>
+        <a href="#enquiry" class="nav-link" style="color: var(--color-red-primary); font-weight:700;">Enquiry</a>
+        <button class="nav-btn" onclick="app.showView('login')">Portal Login</button>
+      </nav>
+      <button class="mobile-menu-toggle" onclick="alert('Use the portal login button directly. Menu items will scroll to sections.')">☰</button>
+    </div>
+  </header>
+
+  <!-- Floating Quick Enquiry Side Tab -->
+  <div class="floating-enquiry-tab" onclick="document.getElementById('enquiry').scrollIntoView({behavior: 'smooth'})">
+    💬 Quick Enquiry
+  </div>
+
+  <!-- ================= 1. LANDING PAGE VIEW ================= -->
+  <div id="view-landing" class="app-view">
+    
+    <!-- Hero Section -->
+    <section class="hero-sec" id="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Admissions Open for Academic Year 2026-27</span>
+        </div>
+        <h1 class="hero-title">
+          Inspiring Analytical <span class="blue">Minds</span> for a <span class="yellow-accent">Brighter</span> Tomorrow.
+        </h1>
+        <p class="hero-desc">
+          Max Foundation provides premier, result-oriented classroom coaching for IIT-JEE, NEET, and Secondary School Foundations. Experience learning powered by mentorship and AI analytics.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-btn" onclick="document.getElementById('fees').scrollIntoView({behavior: 'smooth'})">
+            Explore Courses ➔
+          </button>
+          <button class="secondary-btn" onclick="app.showView('login')">
+            Portal Login
+          </button>
+        </div>
+      </div>
+      
+      <div class="hero-image-container">
+        <div class="hero-art-bg"></div>
+        <img src="hero.png" alt="Max Foundation Students" class="hero-img">
+        
+        <div class="floating-card card-1">
+          <div class="fc-icon-blue">🏆</div>
+          <div class="fc-text">
+            <h4>AIR 14 & 29</h4>
+            <p>JEE Advanced 2025</p>
+          </div>
+        </div>
+        
+        <div class="floating-card card-2">
+          <div class="fc-icon-red">⚡</div>
+          <div class="fc-text">
+            <h4>100% Scholarship</h4>
+            <p>MST Scholarship Test</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- From Director Section -->
+    <section id="about-director">
+      <span class="section-tag">Leadership Message</span>
+      <h2 class="section-title">From the <span>Director's Desk</span></h2>
+      <p class="section-subtitle">A message of innovation and analytical academic pursuit from our founder.</p>
+      
+      <div class="director-card">
+        <div class="director-img-container">
+          <img src="director.png" alt="Dr. Alok Sen, Director" class="director-img">
+        </div>
+        <div class="director-text">
+          <div class="director-quote">
+            "At Max Foundation, we do not teach subjects; we inspire analytical minds."
+          </div>
+          <p class="director-p">
+            Welcome to Max Foundation. Our journey began with a clear mission: to break away from traditional rote-learning systems and nurture deep conceptual understanding instead. In today's highly competitive exams like IIT-JEE and NEET, success requires speed, accuracy, and above all, rigorous logic.
+          </p>
+          <p class="director-p">
+            We combine veteran classroom mentorship with modern learning systems (like our student AI Chatbot and digital repositories) to give every student individual attention. Your dreams are our core foundation.
+          </p>
+          <div class="director-name">Dr. Alok Sen</div>
+          <div class="director-title">Founder & Managing Director, Max Foundation</div>
+          <div class="director-sig">Alok Sen</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-sec">
+      <span class="section-tag">Our Milestones</span>
+      <h2 class="section-title">Celebrating <span>Academic Excellence</span></h2>
+      <p class="section-subtitle">Year after year, our students break records and secure admissions in India's top colleges.</p>
+      
+      <div class="stats-grid">
+        <div class="stat-card blue-theme">
+          <div class="stat-number">950+</div>
+          <div class="stat-title">IIT Selections</div>
+          <div class="stat-desc">Students admitted to top IITs in the past 5 years.</div>
+        </div>
+        <div class="stat-card red-theme">
+          <div class="stat-number">1200+</div>
+          <div class="stat-title">NEET Qualifications</div>
+          <div class="stat-desc">Aspiring doctors secured government medical seats.</div>
+        </div>
+        <div class="stat-card yellow-theme">
+          <div class="stat-number">99.2%</div>
+          <div class="stat-title">Board Success</div>
+          <div class="stat-desc">Average score in CBSE/State Boards Class 10 & 12.</div>
+        </div>
+        <div class="stat-card blue-theme">
+          <div class="stat-number">₹2.4Cr+</div>
+          <div class="stat-title">Scholarships Granted</div>
+          <div class="stat-desc">Financial support for meritorious & needy students.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section id="team">
+      <span class="section-tag">Expert Mentors</span>
+      <h2 class="section-title">Meet Our <span>Core Faculty</span></h2>
+      <p class="section-subtitle">Learn from IIT alumni, PhD scholars, and veteran teachers dedicated to your success.</p>
+      
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-img-placeholder">🔬</div>
+          </div>
+          <div class="team-info">
+            <span class="team-subject">Physics</span>
+            <h3 class="team-name">Dr. Ramesh Sharma</h3>
+            <p class="team-exp">Ex-IIT Professor, 18+ Years Exp.</p>
+          </div>
+        </div>
+        
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-img-placeholder">🧪</div>
+          </div>
+          <div class="team-info">
+            <span class="team-subject">Chemistry</span>
+            <h3 class="team-name">Prof. Sunita Verma</h3>
+            <p class="team-exp">PhD in Organic Chemistry, 15+ Years Exp.</p>
+          </div>
+        </div>
+        
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-img-placeholder">📐</div>
+          </div>
+          <div class="team-info">
+            <span class="team-subject">Mathematics</span>
+            <h3 class="team-name">Mr. Amit Gupta</h3>
+            <p class="team-exp">B.Tech, IIT Delhi, 12+ Years Exp.</p>
+          </div>
+        </div>
+        
+        <div class="team-card">
+          <div class="team-img-wrapper">
+            <div class="team-img-placeholder">🌱</div>
+          </div>
+          <div class="team-info">
+            <span class="team-subject">Biology</span>
+            <h3 class="team-name">Dr. Neha Joshi</h3>
+            <p class="team-exp">MBBS, MD, Pre-Medical Mentor, 10+ Years Exp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities">
+      <span class="section-tag">Learning Environment</span>
+      <h2 class="section-title">World-Class <span>Facilities</span></h2>
+      <p class="section-subtitle">We provide a distraction-free, rich learning infrastructure to optimize student productivity.</p>
+      
+      <div class="facilities-grid">
+        <div class="facility-card">
+          <div class="facility-img-placeholder">🏫</div>
+          <div class="facility-body">
+            <h3 class="facility-title">Smart Interactive Classrooms</h3>
+            <p class="facility-desc">Air-conditioned classrooms equipped with ultra-short-throw smart screens and 3D visualization systems for complex concepts.</p>
+          </div>
+        </div>
+        <div class="facility-card">
+          <div class="facility-img-placeholder">📖</div>
+          <div class="facility-body">
+            <h3 class="facility-title">Hybrid Library & Resource Hub</h3>
+            <p class="facility-desc">Silent research rooms open 12 hours a day, containing over 5,000 reference books and private digital tablets for online study.</p>
+          </div>
+        </div>
+        <div class="facility-card">
+          <div class="facility-img-placeholder">💻</div>
+          <div class="facility-body">
+            <h3 class="facility-title">CBT Test Center</h3>
+            <p class="facility-desc">Dedicated computer labs to simulate actual NTA JEE Main/Advanced and NEET CBT environments for weekly mock evaluations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fee Structure Section -->
+    <section id="fees">
+      <span class="section-tag">Fee & Courses</span>
+      <h2 class="section-title">Transparent <span>Fee Structure</span></h2>
+      <p class="section-subtitle">Choose the plan that suits your academic target. Zero hidden charges, standard installment options.</p>
+      
+      <div class="pricing-tabs-wrapper">
+        <div class="pricing-tabs">
+          <button class="pricing-tab-btn active" id="tab-btn-jee" onclick="app.switchFeeCourse('jee')">IIT-JEE Program</button>
+          <button class="pricing-tab-btn" id="tab-btn-neet" onclick="app.switchFeeCourse('neet')">NEET Medical</button>
+          <button class="pricing-tab-btn" id="tab-btn-foundation" onclick="app.switchFeeCourse('foundation')">Secondary Foundation</button>
+        </div>
+      </div>
+      
+      <div class="fee-card-wrapper">
+        <div class="fee-card" id="fee-card-content">
+          <!-- Dynamically filled by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events">
+      <span class="section-tag">Co-Curriculars</span>
+      <h2 class="section-title">Upcoming <span>Events</span></h2>
+      <p class="section-subtitle">Stay updated with academic webinars, scholarship test deadlines, and seminars.</p>
+      
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-banner-placeholder">📝</div>
+          <div class="event-body">
+            <div>
+              <span class="event-tag">Scholarship</span>
+              <h3 class="event-title">Max Scholarship Test (MST)</h3>
+              <p class="event-desc">Compete at a national level and get up to 100% tuition waiver for JEE/NEET classroom programs.</p>
+            </div>
+            <div class="event-meta">
+              <span>📅 June 15, 2026</span>
+              <span>📍 CBT Test Centers</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="event-card">
+          <div class="event-banner-placeholder">💡</div>
+          <div class="event-body">
+            <div>
+              <span class="event-tag">Webinar</span>
+              <h3 class="event-title">Cracking IIT-JEE without Burnout</h3>
+              <p class="event-desc">A special live seminar by IIT-Delhi alumni on strategic study scheduling and mental resilience.</p>
+            </div>
+            <div class="event-meta">
+              <span>📅 June 20, 2026</span>
+              <span>📍 Seminar Hall / YouTube</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="event-card">
+          <div class="event-banner-placeholder">🔬</div>
+          <div class="event-body">
+            <div>
+              <span class="event-tag">Exhibition</span>
+              <h3 class="event-title">Science & Invention Day</h3>
+              <p class="event-desc">Foundation batches showcase their live physics and chemistry working models. Open to parents.</p>
+            </div>
+            <div class="event-meta">
+              <span>📅 June 28, 2026</span>
+              <span>📍 Max Main Campus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Feedback Section -->
+    <section id="feedback">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title">What Our <span>Students Say</span></h2>
+      <p class="section-subtitle">Real experiences and feedback from students who achieved their dreams with us.</p>
+      
+      <div class="feedback-container">
+        <div class="feedback-slider" id="feedback-slider-inner">
+          <div class="feedback-slide">
+            <div class="feedback-card">
+              <div class="quote-icon">“</div>
+              <div class="feedback-rating">★★★★★</div>
+              <p class="feedback-text">
+                "The doubt counters at Max Foundation are phenomenal. I was struggling with physical chemistry, but Prof. Sunita cleared my fundamentals in a few sessions. Secure class notes saved on the portal made revisions so smooth!"
+              </p>
+              <div class="feedback-author">
+                <div class="author-img-placeholder">RM</div>
+                <h4 class="author-name">Rohan Mehta</h4>
+                <p class="author-score">AIR 148, JEE Advanced 2025</p>
+              </div>
+            </div>
+          </div>
+          <!-- Slides can be toggled by JS -->
+        </div>
+        
+        <div class="feedback-nav">
+          <div class="feedback-dot active" onclick="app.slideFeedback(0)"></div>
+          <div class="feedback-dot" onclick="app.slideFeedback(1)"></div>
+        </div>
+      </div>
+    </section>
+
+    </section>
+
+    <!-- Enquiry Section -->
+    <section id="enquiry" class="glass-panel" style="margin: 4rem auto; max-width: 800px; border-radius: var(--radius-lg); padding: 3rem; box-shadow: var(--shadow-premium);">
+      <span class="section-tag" style="background-color: var(--color-red-light); color: var(--color-red-primary);">Have Questions?</span>
+      <h2 class="section-title">Send Us An <span>Enquiry</span></h2>
+      <p class="section-subtitle">Fill out the form below, and our academic counselor will contact you within 24 hours.</p>
+      
+      <form id="landing-enquiry-form" onsubmit="app.submitEnquiryForm(event)">
+        <div class="grid-2col-form">
+          <div class="form-group">
+            <label class="form-label">Student Name</label>
+            <input type="text" id="enq-student-name" class="form-input" placeholder="e.g. Vikas Patel" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Parent Name</label>
+            <input type="text" id="enq-parent-name" class="form-input" placeholder="e.g. Suresh Patel" required>
+          </div>
+        </div>
+        
+        <div class="grid-2col-form">
+          <div class="form-group">
+            <label class="form-label">Contact Phone</label>
+            <input type="tel" id="enq-phone" class="form-input" placeholder="e.g. +91 98989 12345" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" id="enq-email" class="form-input" placeholder="e.g. vikas@gmail.com" required>
+          </div>
+        </div>
+
+        <div class="grid-2col-form">
+          <div class="form-group">
+            <label class="form-label">Current Grade/Class</label>
+            <select id="enq-grade" class="form-input" required>
+              <option value="Class 9">Class 9</option>
+              <option value="Class 10">Class 10</option>
+              <option value="Class 11">Class 11</option>
+              <option value="Class 12">Class 12</option>
+              <option value="Dropper">Dropper / Repeater</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Course Interest</label>
+            <select id="enq-stream" class="form-input" required>
+              <option value="JEE">IIT-JEE Program</option>
+              <option value="NEET">NEET Medical Achievers</option>
+              <option value="Foundation">Secondary Foundation</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Your Query / Message</label>
+          <textarea id="enq-message" class="form-input" rows="4" placeholder="Enter details of your query here..." required style="resize:vertical; font-family:inherit;"></textarea>
+        </div>
+
+        <button type="submit" class="primary-btn" style="width: 100%; justify-content: center; background: linear-gradient(135deg, var(--color-red-primary), var(--color-red-hover)); box-shadow: 0 8px 24px rgba(239, 68, 68, 0.25);">
+          Submit Enquiry ➔
+        </button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h2>Max Foundation</h2>
+          <p>Nurturing skills, enhancing understanding, and empowering students to conquer India's most challenging exams since 2018.</p>
+        </div>
+        <div class="footer-links-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#about-director">Director's Note</a></li>
+            <li><a href="#team">Our Mentors</a></li>
+            <li><a href="#facilities">Campus Facilities</a></li>
+            <li><a href="#fees">Fee Structure</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h3>Support</h3>
+          <ul class="footer-links">
+            <li><a href="#" onclick="app.showView('login'); return false;">Student Portal</a></li>
+            <li><a href="#" onclick="app.showView('login'); return false;">Teacher Portal</a></li>
+            <li><a href="#" onclick="app.showView('login'); return false;">Admin Login</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h3>Contact Campus</h3>
+          <p style="color:var(--color-text-light); font-size:0.9rem;">
+            📍 4th Floor, Apex Tower, Science City Rd, Ahmedabad, India<br><br>
+            📞 +91 79 98765 432<br>
+            ✉️ contact@maxfoundation.in
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Max Foundation Coaching Institute. All Rights Reserved.</p>
+        <p>Designed with ❤️ for premium education.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ================= 2. AUTHENTICATION / LOGIN VIEW ================= -->
+  <div id="view-login" class="app-view" style="display:none;">
+    <div class="auth-page">
+      <div class="auth-card">
+        <div class="auth-header">
+          <a href="#" class="brand-logo" style="justify-content:center; margin-bottom:1rem;" onclick="app.showView('landing'); return false;">
+            <div class="brand-logo-icon">M</div>
+            <div class="brand-name">Max Foundation</div>
+          </a>
+          <h2>Portal Login</h2>
+          <p class="auth-subtitle">Access your classes, schedules, and administrative panel.</p>
+        </div>
+        
+        <div class="auth-tabs">
+          <button class="auth-tab-btn active" id="btn-tab-student" onclick="app.switchAuthTab('student')">Student</button>
+          <button class="auth-tab-btn" id="btn-tab-teacher" onclick="app.switchAuthTab('teacher')">Teacher</button>
+          <button class="auth-tab-btn" id="btn-tab-admin" onclick="app.switchAuthTab('admin')">Admin</button>
+        </div>
+        
+        <div class="auth-body">
+          
+          <!-- Student Form -->
+          <form id="form-login-student" class="auth-form active" onsubmit="app.handleLogin(event, 'student')">
+            <div class="hint-box" style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+              <div>
+                <strong>Demo Student Account:</strong><br>
+                Email: <code>rahul@gmail.com</code> / Password: <code>student</code>
+              </div>
+              <button type="button" class="table-btn edit" style="margin-left:auto;" onclick="app.autoFillDemo('student')">1-Click Demo</button>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" id="student-email" class="form-input" placeholder="student@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Password</label>
+              <input type="password" id="student-password" class="form-input" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="auth-btn">Access Student Dashboard</button>
+            
+            <div style="text-align:center; margin-top:1rem;">
+              <span style="font-size:0.85rem; color:var(--color-text-muted);">Don't have an account? </span>
+              <a href="#" style="font-size:0.85rem; color:var(--color-blue-primary); font-weight:700;" onclick="app.toggleSignUp(true); return false;">Sign Up Here</a>
+            </div>
+          </form>
+
+          <!-- Student Sign-Up Form (Initially Hidden) -->
+          <form id="form-signup-student" class="auth-form" onsubmit="app.handleSignUp(event)" style="display:none;">
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input type="text" id="signup-name" class="form-input" placeholder="e.g. Rahul Kumar" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" id="signup-email" class="form-input" placeholder="e.g. rahul@gmail.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Contact</label>
+              <input type="text" id="signup-phone" class="form-input" placeholder="e.g. +91 91234 56780" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Select Study Batch</label>
+              <select id="signup-batch" class="form-input" required>
+                <!-- Filled dynamically -->
+              </select>
+            </div>
+            <div class="grid-2col-form">
+              <div class="form-group">
+                <label class="form-label">Create Password</label>
+                <input type="password" id="signup-password" class="form-input" placeholder="••••••••" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Confirm Password</label>
+                <input type="password" id="signup-confirm-password" class="form-input" placeholder="••••••••" required>
+              </div>
+            </div>
+            <button type="submit" class="auth-btn" style="background-color:var(--color-red-primary);">Create Account & Log In</button>
+            
+            <div style="text-align:center; margin-top:1rem;">
+              <span style="font-size:0.85rem; color:var(--color-text-muted);">Already have an account? </span>
+              <a href="#" style="font-size:0.85rem; color:var(--color-blue-primary); font-weight:700;" onclick="app.toggleSignUp(false); return false;">Login Here</a>
+            </div>
+          </form>
+          
+          <!-- Teacher Form -->
+          <form id="form-login-teacher" class="auth-form" onsubmit="app.handleLogin(event, 'teacher')">
+            <div class="hint-box" style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+              <div>
+                <strong>Demo Teacher Account:</strong><br>
+                Email: <code>ramesh.sharma@max.com</code> / Password: <code>teacher</code>
+              </div>
+              <button type="button" class="table-btn edit" style="margin-left:auto;" onclick="app.autoFillDemo('teacher')">1-Click Demo</button>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" id="teacher-email" class="form-input" placeholder="teacher@max.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Password</label>
+              <input type="password" id="teacher-password" class="form-input" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="auth-btn">Access Teacher Dashboard</button>
+          </form>
+          
+          <!-- Admin Form -->
+          <form id="form-login-admin" class="auth-form" onsubmit="app.handleLogin(event, 'admin')">
+            <div class="hint-box" style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+              <div>
+                <strong>Demo Admin Account:</strong><br>
+                Username: <code>admin</code> / Password: <code>admin</code>
+              </div>
+              <button type="button" class="table-btn edit" style="margin-left:auto;" onclick="app.autoFillDemo('admin')">1-Click Demo</button>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Admin Username</label>
+              <input type="text" id="admin-username" class="form-input" placeholder="admin" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Secret PIN</label>
+              <input type="password" id="admin-password" class="form-input" placeholder="••••" required>
+            </div>
+            <button type="submit" class="auth-btn">Authorize Administrative Dashboard</button>
+          </form>
+          
+          <div style="text-align:center; margin-top:1.5rem;">
+            <a href="#" style="font-size:0.85rem; color:var(--color-blue-primary);" onclick="app.showView('landing'); return false;">← Back to Main Website</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 3. STUDENT DASHBOARD VIEW ================= -->
+  <div id="view-student" class="app-view" style="display:none;">
+    <div class="db-layout">
+      
+      <!-- Student Sidebar -->
+      <aside class="db-sidebar">
+        <div>
+          <div class="sidebar-header">
+            <h3 style="color:#fff;">Student Portal</h3>
+          </div>
+          <nav class="sidebar-nav">
+            <a href="#" class="sidebar-link active" id="student-link-overview" onclick="app.switchStudentTab('overview'); return false;">🏠 Overview</a>
+            <a href="#" class="sidebar-link" id="student-link-schedule" onclick="app.switchStudentTab('schedule'); return false;">📅 My Schedule</a>
+            <a href="#" class="sidebar-link" id="student-link-books" onclick="app.switchStudentTab('books'); return false;">📚 Books & PYQs</a>
+            <a href="#" class="sidebar-link" id="student-link-chatbot" onclick="app.switchStudentTab('chatbot'); return false;">🤖 Study AI Bot</a>
+            <a href="#" class="sidebar-link" id="student-link-attendance" onclick="app.switchStudentTab('attendance'); return false;">📈 My Attendance</a>
+          </nav>
+        </div>
+        <div class="sidebar-footer">
+          <button class="logout-btn" onclick="app.logout()">Logout ➔</button>
+        </div>
+      </aside>
+      
+      <!-- Student Main Content -->
+      <main class="db-main">
+        <header class="db-header">
+          <div class="db-title-area">
+            <h2 id="student-header-title">Student Dashboard</h2>
+          </div>
+          <div class="db-user-profile">
+            <div class="profile-avatar-circle" id="student-avatar">RK</div>
+            <div class="profile-details">
+              <span class="profile-name" id="student-profile-name">Rahul Kumar</span>
+              <span class="profile-role" id="student-profile-batch">JEE Elite (Class 12)</span>
+            </div>
+          </div>
+        </header>
+        
+        <div class="db-content">
+          
+          <!-- Tab 1: Student Overview -->
+          <div id="student-tab-overview" class="db-tab-content active">
+            <div class="widgets-grid">
+              <div class="widget-card">
+                <div class="widget-icon-box blue-theme">📅</div>
+                <div class="widget-info">
+                  <h4 id="student-stat-classes">2 Classes</h4>
+                  <p>Scheduled Today</p>
+                </div>
+              </div>
+              <div class="widget-card">
+                <div class="widget-icon-box red-theme">📈</div>
+                <div class="widget-info">
+                  <h4 id="student-stat-attendance">85%</h4>
+                  <p>Attendance Rate</p>
+                </div>
+              </div>
+              <div class="widget-card">
+                <div class="widget-icon-box yellow-theme">📚</div>
+                <div class="widget-info">
+                  <h4 id="student-stat-books">6 PDFs</h4>
+                  <p>In Library</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="layout-2col">
+              <div>
+                <div class="card-block">
+                  <div class="card-block-title">
+                    <span>Upcoming Classes Today</span>
+                    <a href="#" onclick="app.switchStudentTab('schedule'); return false;" style="font-size:0.8rem; color:var(--color-blue-primary)">View Calendar</a>
+                  </div>
+                  <div class="schedule-list" id="student-today-schedule">
+                    <!-- Loaded dynamically -->
+                  </div>
+                </div>
+              </div>
+              
+              <div>
+                <div class="card-block">
+                  <div class="card-block-title">Attendance Rate</div>
+                  <div class="radial-progress-wrapper">
+                    <div class="svg-circle-container">
+                      <svg width="150" height="150">
+                        <circle class="svg-circle-bg" cx="75" cy="75" r="65"></circle>
+                        <circle class="svg-circle-fill" id="student-radial-fill" cx="75" cy="75" r="65"></circle>
+                      </svg>
+                      <div class="svg-circle-text" id="student-radial-text">85%</div>
+                    </div>
+                    <div class="attendance-quick-stats">
+                      <div class="aqs-item">
+                        <h5 id="student-count-present" style="color:#10b981;">7</h5>
+                        <p>Present</p>
+                      </div>
+                      <div class="aqs-item">
+                        <h5 id="student-count-absent" style="color:var(--color-red-primary);">1</h5>
+                        <p>Absent</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 2: My Schedule -->
+          <div id="student-tab-schedule" class="db-tab-content">
+            <div class="card-block">
+              <div class="card-block-title">Complete Class Calendar</div>
+              <div class="schedule-list" id="student-full-schedule">
+                <!-- Loaded dynamically -->
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 3: Books & PYQs -->
+          <div id="student-tab-books" class="db-tab-content">
+            <div class="card-block">
+              <div class="card-block-title">Study Materials & Notes</div>
+              <div class="library-grid" id="student-books-grid">
+                <!-- Loaded dynamically -->
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 4: AI Chatbot -->
+          <div id="student-tab-chatbot" class="db-tab-content">
+            <div class="chatbot-panel">
+              <div class="chatbot-header">
+                <div class="chatbot-avatar">🤖</div>
+                <div class="chatbot-status">
+                  <span class="name">MaxBot AI</span>
+                  <span class="state">Active & ready to teach</span>
+                </div>
+              </div>
+              <div class="chatbot-messages" id="chat-messages-container">
+                <!-- Chat messages loaded here -->
+              </div>
+              <div class="chat-suggestions" id="chat-suggestions-container">
+                <!-- Suggestions chips -->
+              </div>
+              <form class="chatbot-input-area" onsubmit="app.sendChatMessage(event)">
+                <input type="text" id="chat-user-input" class="chatbot-input" placeholder="Ask about schedules, attendance, fees, or explain Newton's laws..." required>
+                <button type="submit" class="chatbot-send-btn">➔</button>
+              </form>
+            </div>
+          </div>
+          
+          <!-- Tab 5: Attendance -->
+          <div id="student-tab-attendance" class="db-tab-content">
+            <div class="card-block">
+              <div class="card-block-title">Detailed Attendance Logs</div>
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Status</th>
+                      <th>Class Session</th>
+                    </tr>
+                  </thead>
+                  <tbody id="student-attendance-table-body">
+                    <!-- Filled dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ================= 4. TEACHER DASHBOARD VIEW ================= -->
+  <div id="view-teacher" class="app-view" style="display:none;">
+    <div class="db-layout">
+      
+      <!-- Teacher Sidebar -->
+      <aside class="db-sidebar">
+        <div>
+          <div class="sidebar-header">
+            <h3 style="color:#fff;">Teacher Portal</h3>
+          </div>
+          <nav class="sidebar-nav">
+            <a href="#" class="sidebar-link active" id="teacher-link-schedule" onclick="app.switchTeacherTab('schedule'); return false;">📅 Schedule Classes</a>
+            <a href="#" class="sidebar-link" id="teacher-link-attendance" onclick="app.switchTeacherTab('attendance'); return false;">📈 Mark Attendance</a>
+            <a href="#" class="sidebar-link" id="teacher-link-upload" onclick="app.switchTeacherTab('upload'); return false;">📤 Upload Materials</a>
+            <a href="#" class="sidebar-link" id="teacher-link-students" onclick="app.switchTeacherTab('students'); return false;">👥 Manage Students</a>
+          </nav>
+        </div>
+        <div class="sidebar-footer">
+          <button class="logout-btn" onclick="app.logout()">Logout ➔</button>
+        </div>
+      </aside>
+      
+      <!-- Teacher Main Content -->
+      <main class="db-main">
+        <header class="db-header">
+          <div class="db-title-area">
+            <h2 id="teacher-header-title">Scheduling Console</h2>
+          </div>
+          <div class="db-user-profile">
+            <div class="profile-avatar-circle" id="teacher-avatar">RS</div>
+            <div class="profile-details">
+              <span class="profile-name" id="teacher-profile-name">Dr. Ramesh Sharma</span>
+              <span class="profile-role">Mentor | Physics Faculty</span>
+            </div>
+          </div>
+        </header>
+        
+        <div class="db-content">
+          
+          <!-- Tab 1: Class Scheduling -->
+          <div id="teacher-tab-schedule" class="db-tab-content active">
+            <div class="actions-bar">
+              <h3>Create Classes</h3>
+              <button class="action-btn-primary" onclick="app.openModal('modal-schedule')">＋ Schedule New Class</button>
+            </div>
+            
+            <div class="card-block">
+              <div class="card-block-title">Your Scheduled Lectures</div>
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Batch</th>
+                      <th>Subject</th>
+                      <th>Date</th>
+                      <th>Timings</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="teacher-schedule-table-body">
+                    <!-- Filled dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 2: Attendance Marking -->
+          <div id="teacher-tab-attendance" class="db-tab-content">
+            <div class="card-block">
+              <div class="card-block-title">Mark Lecture Attendance</div>
+              
+              <div style="display:flex; flex-direction:column; gap:1rem; margin-bottom:1.5rem;">
+                <div>
+                  <label class="form-label">Select Scheduled Lecture</label>
+                  <select id="teacher-attendance-class-select" class="form-input" onchange="app.loadTeacherAttendanceList()">
+                    <!-- Filled dynamically -->
+                  </select>
+                </div>
+                <div id="teacher-attendance-class-info" style="display:none; background-color:var(--color-blue-light); border-left:4px solid var(--color-blue-primary); padding:0.75rem 1rem; border-radius:4px; font-size:0.9rem;">
+                  <!-- Dynamically filled with selected class details -->
+                </div>
+              </div>
+              
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Student ID</th>
+                      <th>Name</th>
+                      <th>Attendance Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="teacher-attendance-table-body">
+                    <tr>
+                      <td colspan="3" style="text-align:center; color:var(--color-text-muted);">Please select a scheduled lecture from the menu above.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              
+              <div style="margin-top:1.5rem; text-align:right;">
+                <button class="action-btn-primary" style="background-color:#10b981;" onclick="app.submitAttendanceMarking()">Save Attendance Logs</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 3: Upload Systems -->
+          <div id="teacher-tab-upload" class="db-tab-content">
+            <div class="actions-bar">
+              <h3>Upload Study Resources</h3>
+              <button class="action-btn-primary" onclick="app.openModal('modal-upload')">＋ Upload PDF / PYQ</button>
+            </div>
+            
+            <div class="card-block">
+              <div class="card-block-title">Uploaded Study Materials</div>
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Resource Title</th>
+                      <th>Subject</th>
+                      <th>Type</th>
+                      <th>Assigned Batch</th>
+                      <th>Filename</th>
+                    </tr>
+                  </thead>
+                  <tbody id="teacher-materials-table-body">
+                    <!-- Filled dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 4: Manage Students -->
+          <div id="teacher-tab-students" class="db-tab-content">
+            <div class="card-block">
+              <div class="card-block-title">Enrolled Students Overview</div>
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Student ID</th>
+                      <th>Name</th>
+                      <th>Email</th>
+                      <th>Assigned Batch</th>
+                      <th>Attendance</th>
+                    </tr>
+                  </thead>
+                  <tbody id="teacher-students-table-body">
+                    <!-- Filled dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ================= 5. ADMIN PORTAL VIEW ================= -->
+  <div id="view-admin" class="app-view" style="display:none;">
+    <div class="db-layout">
+      
+      <!-- Admin Sidebar -->
+      <aside class="db-sidebar">
+        <div>
+          <div class="sidebar-header">
+            <h3 style="color:#fff;">Admin Control Panel</h3>
+          </div>
+          <nav class="sidebar-nav">
+            <a href="#" class="sidebar-link active" id="admin-link-dashboard" onclick="app.switchAdminTab('dashboard'); return false;">🏠 Admin Dashboard</a>
+            <a href="#" class="sidebar-link" id="admin-link-students" onclick="app.switchAdminTab('students'); return false;">👥 Manage Students</a>
+            <a href="#" class="sidebar-link" id="admin-link-teachers" onclick="app.switchAdminTab('teachers'); return false;">👨‍🏫 Manage Teachers</a>
+            <a href="#" class="sidebar-link" id="admin-link-allocations" onclick="app.switchAdminTab('allocations'); return false;">🔗 Assign Batches</a>
+            <a href="#" class="sidebar-link" id="admin-link-enquiries" onclick="app.switchAdminTab('enquiries'); return false;">
+              💬 Enquiries <span id="admin-enq-badge" class="badge-tag red" style="margin-left:auto; display:none; padding:0.1rem 0.4rem; font-size:0.7rem; border-radius:50px;">0</span>
+            </a>
+          </nav>
+        </div>
+        <div class="sidebar-footer">
+          <button class="logout-btn" onclick="app.logout()">Logout ➔</button>
+        </div>
+      </aside>
+      
+      <!-- Admin Main Content -->
+      <main class="db-main">
+        <header class="db-header">
+          <div class="db-title-area">
+            <h2 id="admin-header-title">Admin Dashboard</h2>
+          </div>
+          <div class="db-user-profile">
+            <div class="profile-avatar-circle">AD</div>
+            <div class="profile-details">
+              <span class="profile-name">General Admin</span>
+              <span class="profile-role">Super Admin Authority</span>
+            </div>
+          </div>
+        </header>
+        
+        <div class="db-content">
+          
+          <!-- Tab 1: Dashboard Overview -->
+          <div id="admin-tab-dashboard" class="db-tab-content active">
+            <div class="widgets-grid">
+              <div class="widget-card">
+                <div class="widget-icon-box blue-theme">👥</div>
+                <div class="widget-info">
+                  <h4 id="admin-stat-students-count">4</h4>
+                  <p>Enrolled Students</p>
+                </div>
+              </div>
+              <div class="widget-card">
+                <div class="widget-icon-box red-theme">👨‍🏫</div>
+                <div class="widget-info">
+                  <h4 id="admin-stat-teachers-count">4</h4>
+                  <p>Active Teachers</p>
+                </div>
+              </div>
+              <div class="widget-card">
+                <div class="widget-icon-box yellow-theme">🏫</div>
+                <div class="widget-info">
+                  <h4 id="admin-stat-batches-count">3</h4>
+                  <p>Study Batches</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="layout-2col">
+              <div class="card-block">
+                <div class="card-block-title">Quick Action Panel</div>
+                <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                  <button class="primary-btn" style="justify-content:center; padding:1.25rem;" onclick="app.openModal('modal-student')">＋ Add New Student</button>
+                  <button class="secondary-btn" style="justify-content:center; padding:1.25rem; border-color:var(--color-blue-primary); color:var(--color-blue-primary);" onclick="app.openModal('modal-teacher')">＋ Add New Teacher</button>
+                </div>
+              </div>
+              
+              <div class="card-block">
+                <div class="card-block-title">Coaching Batches</div>
+                <ul class="schedule-list" id="admin-batches-list" style="max-height: 250px; overflow-y:auto;">
+                  <!-- Loaded dynamically -->
+                </ul>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 2: Manage Students -->
+          <div id="admin-tab-students" class="db-tab-content">
+            <div class="actions-bar" style="flex-wrap: wrap; gap: 1rem;">
+              <h3>Database: Students</h3>
+              <div class="search-input-wrapper">
+                <span class="search-icon-pos">🔍</span>
+                <input type="text" id="admin-student-search" class="search-input" placeholder="Search student by name..." oninput="app.renderAdminDashboard()">
+              </div>
+              <button class="action-btn-primary" onclick="app.openModal('modal-student')">＋ Create Student Profile</button>
+            </div>
+            
+            <div class="card-block">
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Student ID</th>
+                      <th>Name</th>
+                      <th>Email</th>
+                      <th>Phone</th>
+                      <th>Password</th>
+                      <th>Assigned Batch</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-students-table-body">
+                    <!-- Filled dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 3: Manage Teachers -->
+          <div id="admin-tab-teachers" class="db-tab-content">
+            <div class="actions-bar">
+              <h3>Database: Teachers</h3>
+              <button class="action-btn-primary" onclick="app.openModal('modal-teacher')">＋ Create Teacher Profile</button>
+            </div>
+            
+            <div class="card-block">
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Teacher ID</th>
+                      <th>Name</th>
+                      <th>Email</th>
+                      <th>Subject Expertise</th>
+                      <th>Phone</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-teachers-table-body">
+                    <!-- Filled dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tab 4: Allocations & Batch control -->
+          <div id="admin-tab-allocations" class="db-tab-content">
+            <div class="card-block">
+              <div class="card-block-title">
+                <span>Mentorship & Batch Allocations</span>
+                <span style="font-size:0.8rem; font-weight:normal; color:var(--color-text-muted)">Changes save immediately.</span>
+              </div>
+              
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Student ID</th>
+                      <th>Name</th>
+                      <th>Allocate Batch</th>
+                      <th>Assign Mentor (Teacher)</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-allocations-table-body">
+                    <!-- Filled dynamically in app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 5: Enquiries Management -->
+          <div id="admin-tab-enquiries" class="db-tab-content">
+            <div class="card-block">
+              <div class="card-block-title">
+                <span>Manage Customer Enquiries</span>
+                <span style="font-size:0.8rem; font-weight:normal; color:var(--color-text-muted)">Track leads and student questions.</span>
+              </div>
+              
+              <div class="db-table-wrapper">
+                <table class="db-table">
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Student & Parent Details</th>
+                      <th>Contact Info</th>
+                      <th>Class & Stream</th>
+                      <th>Query Message</th>
+                      <th>Status</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-enquiries-table-body">
+                    <!-- Filled dynamically in app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ================= ================= ================= -->
+  <!-- ================= MODALS & POPUPS SYSTEM ================= -->
+  <!-- ================= ================= ================= -->
+
+  <!-- Modal: Create/Edit Student -->
+  <div class="modal-overlay" id="modal-student">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-student-title">Create Student Profile</h3>
+        <button class="modal-close-btn" onclick="app.closeModal('modal-student')">✕</button>
+      </div>
+      <form id="form-modal-student" onsubmit="app.submitStudentForm(event)">
+        <input type="hidden" id="modal-student-id">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" id="m-student-name" class="form-input" required placeholder="e.g. John Doe">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" id="m-student-email" class="form-input" required placeholder="e.g. john@gmail.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Contact</label>
+            <input type="text" id="m-student-phone" class="form-input" required placeholder="e.g. +91 99999 88888">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Portal Password</label>
+            <input type="text" id="m-student-password" class="form-input" required placeholder="Default password is 'student'" value="student">
+          </div>
+          <div class="grid-2col-form">
+            <div class="form-group">
+              <label class="form-label">Class Batch</label>
+              <select id="m-student-batch" class="form-input" required>
+                <!-- Filled dynamically -->
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Mentor Teacher</label>
+              <select id="m-student-teacher" class="form-input" required>
+                <!-- Filled dynamically -->
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="modal-cancel-btn" onclick="app.closeModal('modal-student')">Cancel</button>
+          <button type="submit" class="modal-save-btn">Save Student Account</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Create/Edit Teacher -->
+  <div class="modal-overlay" id="modal-teacher">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-teacher-title">Create Teacher Profile</h3>
+        <button class="modal-close-btn" onclick="app.closeModal('modal-teacher')">✕</button>
+      </div>
+      <form id="form-modal-teacher" onsubmit="app.submitTeacherForm(event)">
+        <input type="hidden" id="modal-teacher-id">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" id="m-teacher-name" class="form-input" required placeholder="e.g. Dr. Jane Smith">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" id="m-teacher-email" class="form-input" required placeholder="e.g. jane.smith@max.com">
+          </div>
+          <div class="grid-2col-form">
+            <div class="form-group">
+              <label class="form-label">Subject Expertise</label>
+              <select id="m-teacher-subject" class="form-input" required>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Biology">Biology</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Contact Phone</label>
+              <input type="text" id="m-teacher-phone" class="form-input" required placeholder="+91 98765 xxxxx">
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="modal-cancel-btn" onclick="app.closeModal('modal-teacher')">Cancel</button>
+          <button type="submit" class="modal-save-btn">Save Teacher Account</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Schedule Lecture (Teacher side) -->
+  <div class="modal-overlay" id="modal-schedule">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Schedule New Class</h3>
+        <button class="modal-close-btn" onclick="app.closeModal('modal-schedule')">✕</button>
+      </div>
+      <form onsubmit="app.submitScheduleForm(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Class Batch Target</label>
+            <select id="sched-batch-select" class="form-input" required>
+              <!-- Filled dynamically -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject Topic</label>
+            <input type="text" id="sched-subject" class="form-input" required placeholder="e.g. Kinematics Lecture 3">
+          </div>
+          <div class="grid-2col-form">
+            <div class="form-group">
+              <label class="form-label">Class Date</label>
+              <input type="date" id="sched-date" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Timings</label>
+              <input type="text" id="sched-time" class="form-input" required placeholder="e.g. 14:30 - 16:00">
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="modal-cancel-btn" onclick="app.closeModal('modal-schedule')">Cancel</button>
+          <button type="submit" class="modal-save-btn">Schedule Class</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Upload Resource (Teacher side) -->
+  <div class="modal-overlay" id="modal-upload">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Upload Study Resource</h3>
+        <button class="modal-close-btn" onclick="app.closeModal('modal-upload')">✕</button>
+      </div>
+      <form onsubmit="app.submitUploadForm(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Resource Title</label>
+            <input type="text" id="upl-name" class="form-input" required placeholder="e.g. HC Verma Friction Doubt Solutions">
+          </div>
+          <div class="grid-2col-form">
+            <div class="form-group">
+              <label class="form-label">Subject</label>
+              <select id="upl-subject" class="form-input" required>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Biology">Biology</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Document Type</label>
+              <select id="upl-type" class="form-input" required>
+                <option value="Book">E-Book / Notes</option>
+                <option value="PYQ">Past Year Paper (PYQ)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Select Batch Target</label>
+            <select id="upl-batch" class="form-input" required>
+              <!-- Filled dynamically -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Resource File Name (Mock Upload)</label>
+            <input type="text" id="upl-file" class="form-input" required placeholder="e.g. friction_doubts_sol.pdf">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="modal-cancel-btn" onclick="app.closeModal('modal-upload')">Cancel</button>
+          <button type="submit" class="modal-save-btn">Publish to Library</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Loading scripts -->
+  <script src="database.js"></script>
+  <script src="chatbot.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
